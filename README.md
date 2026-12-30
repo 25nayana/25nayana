@@ -1,8 +1,10 @@
-# Hey, I'm Nayana! 👋
+<h1 align="center">👋 Hi, I'm Nayana!</h1>
+
 <p align="center">
-  <strong>Computer Science Student | Systems & ML Enthusiast | Writer</strong><br>
-  <em>Exploring the intersection of high-performance systems and intelligent algorithms.</em>
+  <strong>Computer Science Student | AI & Backend Enthusiast</strong><br>
+  <em>Exploring AI, building scalable backend systems, and turning ideas into impactful applications.</em>
 </p>
+
 ## About Me
 
 - Exploring AI and backend systems.
